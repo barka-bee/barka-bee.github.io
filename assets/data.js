@@ -34,6 +34,7 @@ window.SITE = {
       place: "Tel Aviv",
       title: "When Agents Go Rogue",
       url: "https://cyberweektau.com/events/when-ai-meets-cyber/",
+      video: "https://www.youtube.com/watch?v=ulw0CkKgFOM",
       slides: "slides/off-script-at-scale-cyber-week-2026.pdf"
     },
     {
